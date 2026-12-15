@@ -9,5 +9,3 @@ Archive and technical documentation for **Car Sweet Care**, an autonomous robot 
 * **Alert System:** Red LED indicator and piezo buzzer triggered when medium or high gas thresholds are detected.
 * **Power Supply:** Dedicated 6V battery pack (4x AA) isolated from the 5V Arduino logic rail to safely drive the motors.
 
-## Interactive Simulation
-* **Tinkercad Circuit & Code Simulation:** [View Simulation](https://tinkercad.com)
